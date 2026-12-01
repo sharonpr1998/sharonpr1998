@@ -1,74 +1,232 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm sharon raju</h1>
-<h3 align="center">Student</h3>
+# 👋 Hi, I'm Sharon Raju
 
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=sharonpr1998">
-    <img src="https://komarev.com/ghpvc/?username=sharonpr1998&label=Profile%20views&color=00FFFF&style=flat-square" alt="sharonpr1998's profile views" />
-  </a>
-</p>
+### 🐍 Python Developer | AI & Backend Enthusiast | Full-Stack Developer
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Banner" width="100%" />
+I build practical, production-focused applications with **Python, AI/LLM technologies, backend systems, and modern web technologies.**
 
-## 📌 About Me
-- B.Com → IT 💻
-- Full-Stack JavaScript (MERN)
-- Code. Build. Improve.
+I enjoy turning ideas into working software — from **REST APIs and databases** to **AI-powered applications and full-stack systems**.
 
+---
 
-## 🧠 My Focus Areas
-- Web Development
-- Full stack developer
+## 🧠 What I Do
 
+```text
+🐍 Python Backend Development
+🤖 AI / LLM Applications
+🔎 RAG & AI-powered Search
+⚡ REST API Development
+🗄️ PostgreSQL & MongoDB
+🌐 Full-Stack Web Development
+🔐 Authentication & RBAC
+🐳 Docker & CI/CD
+```
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sharonpr1998&show_icons=true&theme=dracula&hide_border=true&count_private=true&cache_seconds=86400" alt="sharonpr1998's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=sharonpr1998&theme=dracula&hide_border=true&cache_seconds=86400" alt="sharonpr1998's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sharonpr1998&theme=dracula&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="sharon raju's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=sharonpr1998&theme=dracula&radius=10" alt="sharonpr1998's Activity Graph" />
-</p>
+---
 
+## 🐍 Python is My Primary Language
 
-## 🛠️ Languages & Tools
+I'm currently focusing strongly on **Python development**, especially backend engineering and AI-powered applications.
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /></p>
+### Python Stack
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /></p>
+\<p align="left"> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" width="45"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg)" width="45"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg)" width="45"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg)" width="45"/> \</p>
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+**Python • FastAPI • SQLAlchemy • PostgreSQL**
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /></p>
+### AI / LLM
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
+**LLMs • RAG • LangChain • Ollama • Prompt Engineering**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharonpr1998&layout=compact&theme=dracula&hide_border=true&langs_count=10&cache_seconds=86400" alt="Top Languages" />
-</p>
+---
 
-## 🔗 Connect with Me
-<p align="left"> <a href="mailto:sharonpr1998@gmail.com" target="_blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="sharon raju's Email"/></a></p>
+## 🛠️ Tech Stack
 
-## 💬 Quote
-> I speak JavaScript more fluently than English
+### Programming Languages
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-</picture>
+\<p align="left"> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" width="40"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" width="40"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg)" width="40"/> \</p>
 
-<p align="center"><a href="https://www.buymeacoffee.com/chamidudili" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a></p>
+**Python • JavaScript • TypeScript**
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Bottom Line" width="100%" />
-</div>
+### Backend
 
+\<p align="left"> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg)" width="40"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg)" width="40"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg)" width="40"/> \</p>
+
+**FastAPI • Node.js • Express.js • REST APIs • JWT • RBAC**
+
+### Databases
+
+\<p align="left"> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg)" width="40"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg)" width="40"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg)" width="40"/> \</p>
+
+**PostgreSQL • MongoDB • Redis**
+
+### Frontend
+
+\<p align="left"> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg)" width="40"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg)" width="40"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" width="40"/> \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)" width="40"/> \</p>
+
+**React.js • Next.js • TypeScript • HTML5 • CSS3**
+
+### DevOps & Tools
+
+\<p align="left">
+\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg)" width="40"/>
+\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" width="40"/>
+\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" width="40"/>
+\</p>
+
+**Docker • Git • GitHub • CI/CD • npm • Postman**
+
+---
+
+# 🚀 Featured Projects
+
+## 🏢 Business Operations Management System — ERP
+
+**Next.js • TypeScript • Node.js • Express • MongoDB • REST API • RBAC • JWT • Joi**
+
+A full-stack ERP system for managing mobile sales, inventory, services, employees and attendance.
+
+### Key Features
+
+- 🔐 JWT authentication and role-based access control
+- 📍 GPS-based attendance validation
+- 🤳 Selfie capture and face verification
+- ⏱️ 8-hour attendance and overtime tracking
+- 📱 Mobile product and inventory management
+- 🧾 Purchase, sales and expense management
+- 🔧 Repair workflow with IMEI tracking
+- 📩 SMS notifications for repair updates
+- 👥 Customer and employee management
+
+🔗 **Live Demo:** [https://mobileshop-erp.vercel.app/](https://mobileshop-erp.vercel.app/)
+
+---
+
+## 📦 custom-email-otp-template
+
+**TypeScript • Node.js • npm**
+
+An open-source customizable OTP email template package.
+
+### Features
+
+- Customizable OTP email templates
+- Multiple responsive email designs
+- Configurable branding
+- Reusable API
+- TypeScript support
+- Tested and published as an npm package
+
+🔗 **npm:** [https://www.npmjs.com/package/custom-email-otp-template](https://www.npmjs.com/package/custom-email-otp-template)
+
+---
+
+# 📊 GitHub Analytics
+
+\<p align="center">
+\<img src="[https://github-readme-stats.vercel.app/api?username=sharonpr1998&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sharonpr1998\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="180"/>
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sharonpr1998&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=sharonpr1998\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" height="180"/>
+\</p>
+
+---
+
+# 🔥 Contribution Streak
+
+\<p align="center">
+\<img src="[https://streak-stats.demolab.com?user=sharonpr1998&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sharonpr1998\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+# 🐍 My Contribution Activity
+
+\<p align="center">
+\<img src="[https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)" />
+\</p>
+
+---
+
+# 📈 GitHub Activity
+
+\<p align="center">
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=sharonpr1998&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=sharonpr1998\&theme=tokyo-night\&hide_border=true\&area=true)" />
+\</p>
+
+---
+
+# 🏆 GitHub Achievements
+
+\<p align="center">
+\<img src="[https://github-profile-trophy.vercel.app/?username=sharonpr1998&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8](https://github-profile-trophy.vercel.app/?username=sharonpr1998\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8)" />
+\</p>
+
+---
+
+# 💼 Professional Experience
+
+### Full Stack Developer
+
+**Beet Stack-Solution**
+`Sep 2025 – Oct 2026`
+
+- Built responsive applications using React.js, Next.js and TypeScript
+- Developed secure REST APIs using Node.js and Express.js
+- Integrated MongoDB and PostgreSQL
+- Implemented authentication and RBAC
+- Used Redis for caching and performance improvements
+- Containerized applications using Docker
+- Worked with CI/CD workflows
+- Used AI tools to improve development, debugging and documentation
+
+---
+
+# 🎯 Currently Learning
+
+```text
+🐍 Advanced Python
+⚡ FastAPI
+🗄️ PostgreSQL + SQLAlchemy
+🤖 LLM Applications
+🔎 RAG Systems
+🦜 LangChain
+🦙 Ollama
+🐳 Docker
+☁️ Cloud & DevOps
+```
+
+---
+
+# 📫 Connect With Me
+
+\<p align="left">
+
+\<a href="[https://www.linkedin.com/in/sharonraju-dev/](https://www.linkedin.com/in/sharonraju-dev/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+
+\<a href="[https://github.com/sharonpr1998](https://github.com/sharonpr1998)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\<a href="mailto\:sharonpr1998\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\</p>
+
+---
+
+## ⚡ A Little About Me
+
+```text
+💻 Build → Break → Debug → Improve
+🐍 Python is my primary focus
+🤖 Exploring AI & LLM engineering
+🚀 Building real-world projects
+📚 Learning something new every day
+```
+
+> **"Build things that solve real problems."**
+
+---
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=sharonpr1998&style=for-the-badge&color=blue](https://komarev.com/ghpvc/?username=sharonpr1998\&style=for-the-badge\&color=blue)" />
+\</p>
