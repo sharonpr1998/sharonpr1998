@@ -1,209 +1,140 @@
-<!-- ═══════════════ HERO ═══════════════ -->
+<!-- Theme: Violet #A855F7 · Light violet #C084FC · Dark #0D1117 -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:000000,45:003b12,100:00ff41&section=header&text=Sharon%20Raju&fontSize=62&fontColor=00ff41&fontAlignY=38&desc=Python%20%E2%80%A2%20FastAPI%20%E2%80%A2%20AI%2FLLM%20%E2%80%A2%20Full-Stack&descSize=20&descColor=c9d1d9&descAlignY=60&animation=fadeIn" width="100%" />
+  <img src="assets/hero-banner.jpeg" alt="Sharon Raju - Python, AI and Full-Stack Developer" width="100%" />
 </p>
+
+<h1 align="center">Sharon Raju</h1>
 
 <p align="center">
   <a href="https://github.com/sharonpr1998">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00FF41&center=true&vCenter=true&width=760&height=50&lines=Python+Backend+Developer;AI+%2F+LLM+%26+RAG+Application+Builder;Full-Stack+Engineer+%28React+%C2%B7+Next.js+%C2%B7+Node.js%29;Open+to+new+opportunities+%F0%9F%9A%80" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=700&height=40&lines=Python+Backend+Developer;AI+%2F+LLM+%26+RAG+Applications;Full-Stack+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Node.js;Open+to+new+opportunities" alt="Role typing animation" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sharonraju-dev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:sharonpr1998@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-00ff41?style=for-the-badge&logo=gmail&logoColor=black"></a>
-  <a href="https://mobileshop-erp.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-ERP%20Project-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="https://www.npmjs.com/package/custom-email-otp-template"><img src="https://img.shields.io/badge/npm-Published%20Package-CB3837?style=for-the-badge&logo=npm&logoColor=white"></a>
+  <a href="mailto:sharonpr1998@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-A855F7?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://mobileshop-erp.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-ERP_System-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://www.npmjs.com/package/custom-email-otp-template"><img src="https://img.shields.io/badge/npm-Published_Package-CB3837?style=for-the-badge&logo=npm&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/sharonpr1998?label=Followers&style=flat-square&logo=github&color=00ff41&labelColor=0d1117">
-  <img src="https://img.shields.io/github/stars/sharonpr1998?style=flat-square&logo=github&color=00ff41&labelColor=0d1117">
-  <img src="https://komarev.com/ghpvc/?username=sharonpr1998&style=flat-square&label=PROFILE+VIEWS&color=00ff41&labelColor=0d1117">
+  <img src="https://img.shields.io/github/followers/sharonpr1998?label=Followers&style=flat-square&logo=github&color=A855F7&labelColor=0D1117">
+  <img src="https://img.shields.io/github/stars/sharonpr1998?style=flat-square&logo=github&color=A855F7&labelColor=0D1117">
+  <img src="https://komarev.com/ghpvc/?username=sharonpr1998&style=flat-square&label=PROFILE+VIEWS&color=A855F7&labelColor=0D1117">
 </p>
 
----
+<br/>
 
-## 🧾 Recruiter Snapshot
+## Overview
+
+I'm a **Python-first developer** who builds secure REST APIs, database-backed backend systems, AI-powered applications (LLMs and RAG) and modern React/Next.js frontends. I bring **production full-stack experience** (authentication, RBAC, caching, Docker, CI/CD) and I'm now focused on **Python backend and AI engineering**.
 
 | | |
-|---|---|
-| 👤 **Name** | Sharon Raju |
-| 🎯 **Target roles** | Python Backend Developer · AI/LLM Engineer · Full-Stack Developer |
-| 💼 **Experience** | Full Stack Developer @ Beet Stack-Solution (Sep 2025 – Oct 2026) |
-| 🐍 **Core stack** | Python · FastAPI · PostgreSQL · SQLAlchemy |
-| 🤖 **AI focus** | LLMs · RAG · LangChain · Ollama · Prompt Engineering |
-| ⚛️ **Full-stack** | React.js · Next.js · TypeScript · Node.js · Express.js |
-| 📬 **Contact** | [sharonpr1998@gmail.com](mailto:sharonpr1998@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sharonraju-dev/) |
-| ✅ **Availability** | Open to full-time roles, internships & freelance |
+|:--|:--|
+| **Target roles** | Python Backend Developer · AI/LLM Engineer · Full-Stack Developer |
+| **Latest role** | Full Stack Developer, Beet Stack-Solution (Sep 2025 – Oct 2026) |
+| **Core stack** | Python · FastAPI · PostgreSQL · SQLAlchemy |
+| **AI focus** | LLMs · RAG · LangChain · Ollama · Prompt Engineering |
+| **Full-stack** | React.js · Next.js · TypeScript · Node.js · Express.js |
+| **Availability** | Open to full-time roles, internships and freelance work |
+| **Contact** | [sharonpr1998@gmail.com](mailto:sharonpr1998@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sharonraju-dev/) |
 
----
+<br/>
 
-## 👋 About Me
-
-I'm a **Python-first developer** who builds real-world applications: secure REST APIs, database-backed backends, AI-powered apps (LLMs + RAG) and modern React/Next.js frontends.
-I'm currently going deep on **Python backend systems and AI-powered applications**, while bringing **production full-stack experience** (auth, RBAC, caching, Docker, CI/CD).
-
-```python
-class SharonRaju:
-    role     = "Python Backend • AI/LLM • Full-Stack Developer"
-    focus    = ["FastAPI", "PostgreSQL", "LLM apps", "RAG", "Next.js"]
-    mindset  = "Build • Break • Debug • Improve"
-    status   = "Open to work 🟢"
-```
-
----
-
-## ⚡ Tech Stack
-
-### 🐍 Backend & Python
-<p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,sqlalchemy,nodejs,express&perline=6" />
-  <img src="https://img.shields.io/badge/REST_APIs-00ff41?style=for-the-badge&logo=swagger&logoColor=black" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-  <img src="https://img.shields.io/badge/RBAC-8A2BE2?style=for-the-badge&logo=auth0&logoColor=white" />
-</p>
-
-### 🎨 Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css&perline=6" />
-</p>
-
-### 🗄️ Databases & Caching
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&perline=6" />
-</p>
-
-### 🤖 AI / LLM
-<p>
-  <img src="https://img.shields.io/badge/LLMs-00ff41?style=for-the-badge&logo=openai&logoColor=black" />
-  <img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-0A66C2?style=for-the-badge&logo=anthropic&logoColor=white" />
-</p>
-
-### 🐳 DevOps & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,postman,npm,vscode&perline=7" />
-</p>
-
-<details>
-<summary><b>📋 Full skills table (click to expand)</b></summary>
+## Tech Stack
 
 | Category | Technologies |
-|---|---|
-| 🐍 **Languages** | Python, JavaScript (ES6+), TypeScript, HTML5, CSS3 |
-| ⚡ **Backend** | FastAPI, Node.js, Express.js, REST APIs |
-| 🤖 **AI** | LLM, RAG, LangChain, Ollama, Prompt Engineering |
-| 🗄️ **Database** | PostgreSQL, SQLAlchemy, MongoDB, Redis |
-| ⚛️ **Frontend** | React.js, Next.js, TypeScript |
-| 🔐 **Security** | JWT, RBAC, Joi validation |
-| 🐳 **DevOps** | Docker, CI/CD, Git, GitHub |
-| 🛠️ **Tools** | Postman, npm, VS Code |
+|:--|:--|
+| **Backend** | <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express&theme=dark" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css&theme=dark" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis&theme=dark" /> |
+| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,postman,npm,vscode&theme=dark" /> |
+| **AI / LLM** | <img src="https://img.shields.io/badge/LLMs-A855F7?style=flat-square&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square&logo=databricks&logoColor=white" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" /> <img src="https://img.shields.io/badge/Prompt_Engineering-6D28D9?style=flat-square" /> |
+| **APIs & Security** | <img src="https://img.shields.io/badge/REST_APIs-A855F7?style=flat-square&logo=swagger&logoColor=white" /> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" /> <img src="https://img.shields.io/badge/RBAC-7C3AED?style=flat-square" /> <img src="https://img.shields.io/badge/Joi-6D28D9?style=flat-square" /> |
 
-</details>
+<br/>
 
----
+## Featured Projects
 
-## 🚀 Featured Projects
+### Business Operations Management System (ERP)
 
-### 🏢 Business Operations Management System (ERP)
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white">
-</p>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white">
 
-A full-stack ERP for **mobile sales, inventory, service, employees and attendance**, built for real shop operations.
+A full-stack ERP for mobile shop operations covering sales, inventory, service, employees and attendance.
 
-- 🔐 JWT authentication with role-based access control (RBAC)
-- 📍 GPS-based attendance validation
-- 🤳 Selfie + face verification
-- ⏱️ 8-hour attendance tracking
-- 📦 Inventory & product management
-- 🧾 Purchase, sales & expense management
-- 🔧 IMEI-based repair tracking with 📩 SMS notifications
-- 👥 Customer & employee management
+| Area | Highlights |
+|:--|:--|
+| **Security** | JWT authentication with role-based access control (RBAC) |
+| **Attendance** | GPS location validation, selfie and face verification, 8-hour tracking |
+| **Inventory & finance** | Product management, purchase, sales and expense tracking |
+| **Service** | IMEI-based repair tracking with SMS notifications |
+| **People** | Customer and employee management |
 
-🔗 **[Live Demo →](https://mobileshop-erp.vercel.app/)**
+**[View Live Demo →](https://mobileshop-erp.vercel.app/)**
 
----
+<br/>
 
-### 📦 custom-email-otp-template
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white">
-</p>
+### custom-email-otp-template
 
-Open-source, **published npm package**: reusable, responsive OTP email templates with configurable branding.
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"> <img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white">
 
-🔗 **[View on npm →](https://www.npmjs.com/package/custom-email-otp-template)**
+An open-source npm package with reusable, responsive OTP email templates and configurable branding.
 
----
+**[View on npm →](https://www.npmjs.com/package/custom-email-otp-template)**
 
-## 💼 Experience
+<br/>
 
-### Full Stack Developer · **Beet Stack-Solution**
-`Sep 2025 – Oct 2026`
+## Experience
 
-- Built frontends with **React.js, Next.js and TypeScript**
-- Developed **REST APIs** with Node.js and Express.js
-- Integrated **MongoDB and PostgreSQL**
-- Implemented **authentication and RBAC**
-- Added **Redis caching** for performance
-- Containerized apps with **Docker** and set up **CI/CD workflows**
+**Full Stack Developer** · Beet Stack-Solution · *Sep 2025 – Oct 2026*
+
+- Built frontends with React.js, Next.js and TypeScript
+- Developed REST APIs with Node.js and Express.js
+- Integrated MongoDB and PostgreSQL databases
+- Implemented authentication and role-based access control
+- Added Redis caching to improve performance
+- Containerized applications with Docker and set up CI/CD workflows
 - Used AI-assisted development and debugging to ship faster
 
----
+<br/>
 
-## 🎯 Currently Learning & Building
+## Current Focus
 
-```text
-🐍 Python Backend Development      ⚡ FastAPI
-🗄️ PostgreSQL + SQLAlchemy         🤖 LLM Applications
-🔎 RAG Systems                      🦜 LangChain
-🦙 Ollama                           🐳 Docker & DevOps
-```
+| Backend | AI / LLM | Infrastructure |
+|:--|:--|:--|
+| Python backend development | LLM applications | Docker |
+| FastAPI | RAG systems | CI/CD |
+| PostgreSQL + SQLAlchemy | LangChain · Ollama | DevOps fundamentals |
 
----
+<br/>
 
-## 📊 GitHub Stats
+## GitHub Activity
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=sharonpr1998&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9&ring_color=00ff41" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharonpr1998&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sharonpr1998&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=A855F7&text_color=C9D1D9&ring_color=A855F7" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharonpr1998&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=C9D1D9" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=sharonpr1998&hide_border=true&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" />
+  <img src="https://streak-stats.demolab.com?user=sharonpr1998&hide_border=true&background=0D1117&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sharonpr1998&bg_color=0d1117&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sharonpr1998&bg_color=0D1117&color=C084FC&line=A855F7&point=FFFFFF&area=true&area_color=A855F7&hide_border=true" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
-</p>
+<br/>
 
----
-
-## 📫 Let's Connect
+## Get in Touch
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sharonraju-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:sharonpr1998@gmail.com"><img src="https://img.shields.io/badge/Email-A855F7?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://github.com/sharonpr1998"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="mailto:sharonpr1998@gmail.com"><img src="https://img.shields.io/badge/Email-00ff41?style=for-the-badge&logo=gmail&logoColor=black"></a>
 </p>
 
-<p align="center">
-  <b>🐍 Python → 🤖 AI → ⚡ Backend → 🚀 Full-Stack</b><br/>
-  <i>Build • Break • Debug • Improve</i>
-</p>
+<p align="center"><i>Build · Break · Debug · Improve</i></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00ff41,55:003b12,100:000000&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0D1117,50:4C1D95,100:A855F7&section=footer" width="100%" />
